@@ -100,7 +100,7 @@ export default function ProjectsSection() {
     active === ALL ? projects : projects.filter((p) => p.type === active);
 
   return (
-    <section id="proyectos" className="py-24 bg-[#f5f3ff] dark:bg-[#0f0a1e]">
+    <section id="proyectos" className="py-24">
       <div className="max-w-6xl mx-auto px-6">
 
         {/* Section header */}

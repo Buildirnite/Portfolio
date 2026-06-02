@@ -85,7 +85,7 @@ function SkillColumn({
 
 export default function StackSection() {
   return (
-    <section id="stack" className="py-24 bg-zinc-50/60 dark:bg-[#1a1030]">
+    <section id="stack" className="py-24">
       <div className="max-w-6xl mx-auto px-6">
 
         {/* Section header */}

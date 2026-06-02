@@ -100,7 +100,7 @@ function TimelineItem({
 
 export default function TrayectoriaSection() {
   return (
-    <section id="trayectoria" className="py-24 bg-white dark:bg-[#0d0820]">
+    <section id="trayectoria" className="py-24">
       <div className="max-w-6xl mx-auto px-6">
 
         <div className="mb-16">
@@ -121,7 +121,7 @@ export default function TrayectoriaSection() {
             <span className="font-mono text-zinc-400 dark:text-[#606070] text-[11px] uppercase tracking-widest block mb-7">
               // experiencia & formación
             </span>
-            <div>
+            <div className="bg-white dark:bg-[#1a1030] border border-zinc-200 dark:border-[#2a2040] rounded-2xl p-6">
               {timeline.map((item, i) => (
                 <TimelineItem
                   key={item.year}

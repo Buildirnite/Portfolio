@@ -39,6 +39,10 @@ body {
   color: #09090b;
 }
 
+.dark body {
+  background: #0f0a1e;
+}
+
 h1, h2, h3, h4, h5, h6 {
   font-family: 'Archivo', system-ui, sans-serif;
 }

@@ -24,8 +24,8 @@ function LinkedinIcon({ size = 20 }: { size?: number }) {
 }
 
 const socials = [
-  { Icon: GithubIcon, href: 'https://github.com/ronaldtrejo', label: 'GitHub' },
-  { Icon: LinkedinIcon, href: 'https://linkedin.com/in/ronaldtrejo', label: 'LinkedIn' },
+  { Icon: GithubIcon, href: 'https://github.com/Buildirnite', label: 'GitHub' },
+  { Icon: LinkedinIcon, href: 'https://www.linkedin.com/in/ronald-trejo', label: 'LinkedIn' },
   { Icon: Mail, href: 'mailto:ronald212212@gmail.com', label: 'Email' },
 ];
 
@@ -38,7 +38,7 @@ export default function Footer() {
   };
 
   return (
-    <footer className="bg-[#0f0a1e] border-t-2 border-violet-600/40">
+    <footer className="relative z-[1] bg-[#0f0a1e] border-t-2 border-violet-600/40">
       <div className="max-w-6xl mx-auto px-6 py-12">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-10 items-start">
           {/* Left: name + role */}

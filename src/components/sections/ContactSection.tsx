@@ -237,7 +237,7 @@ function ContactForm() {
 
 export default function ContactSection() {
   return (
-    <section id="contacto" className="py-24 bg-[#f5f3ff] dark:bg-[#0f0a1e]">
+    <section id="contacto" className="py-24">
       <div className="max-w-6xl mx-auto px-6">
 
         {/* Section header */}
@@ -259,7 +259,7 @@ export default function ContactSection() {
 
           {/* ── LEFT: form ──────────────────────────────────────────── */}
           <ScrollReveal direction="right" delay={0.1}>
-            <div className="bg-zinc-50/60 dark:bg-[#1a1030] border border-zinc-200 dark:border-[#2a2040] rounded-2xl p-5 sm:p-8">
+            <div className="bg-zinc-50 dark:bg-[#1a1030] border border-zinc-200 dark:border-[#2a2040] rounded-2xl p-5 sm:p-8">
               <ContactForm />
             </div>
           </ScrollReveal>
@@ -285,7 +285,7 @@ export default function ContactSection() {
                     <span className="font-mono text-violet-600 dark:text-violet-400 text-[11px] font-semibold uppercase tracking-widest">
                       {card.label}
                     </span>
-                    <span className="text-zinc-800 dark:text-[#f0f0f0] text-sm font-medium truncate">
+                    <span className={`text-zinc-800 dark:text-[#f0f0f0] text-sm font-medium truncate${card.label === '// email' ? ' select-none' : ''}`}>
                       {card.value}
                     </span>
                   </div>

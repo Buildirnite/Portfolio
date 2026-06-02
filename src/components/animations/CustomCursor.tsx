@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { motion, useMotionValue, useSpring } from 'motion/react';
+import { motion, useMotionValue, useSpring, useMotionTemplate } from 'motion/react';
 import { useThemeContext } from '@/context/ThemeContext';
 
 export default function CustomCursor() {
@@ -12,6 +12,13 @@ export default function CustomCursor() {
 
   const ringX = useSpring(mouseX, { stiffness: 140, damping: 16, mass: 0.6 });
   const ringY = useSpring(mouseY, { stiffness: 140, damping: 16, mass: 0.6 });
+
+  // Glow — lazier spring so el spotlight se arrastra suavemente
+  const glowX = useSpring(mouseX, { stiffness: 50, damping: 22, mass: 1 });
+  const glowY = useSpring(mouseY, { stiffness: 50, damping: 22, mass: 1 });
+
+  const glowDark  = useMotionTemplate`radial-gradient(600px at ${glowX}px ${glowY}px, rgba(124,58,237,0.06), transparent 80%)`;
+  const glowLight = useMotionTemplate`radial-gradient(600px at ${glowX}px ${glowY}px, rgba(109,40,217,0.04), transparent 80%)`;
 
   useEffect(() => {
     if (window.matchMedia('(hover: none)').matches) {
@@ -57,6 +64,13 @@ export default function CustomCursor() {
 
   return (
     <>
+      {/* Full-page spotlight glow */}
+      <motion.div
+        aria-hidden="true"
+        className="fixed inset-0 z-0 pointer-events-none"
+        style={{ background: theme === 'dark' ? glowDark : glowLight }}
+      />
+
       {/* Small dot — snaps instantly */}
       <motion.div
         aria-hidden="true"
