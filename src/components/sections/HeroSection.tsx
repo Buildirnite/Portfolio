@@ -105,7 +105,7 @@ export default function HeroSection() {
             {/* Foto */}
             <div className="absolute inset-[3px] rounded-full overflow-hidden">
               <img
-                src="/mifoto.webp"
+                src={`${import.meta.env.BASE_URL}mifoto.webp`}
                 alt="Ronald Trejo"
                 className="w-full h-full object-cover"
                 draggable={false}
